@@ -23,17 +23,12 @@ class ProductRepository {
   Future<List<ProductModel>> getProducts() async {
     final rawList = await apiService.fetchProducts();
 
-    // Defensive: ensure we received a list
-    if (rawList is! List) {
-      throw Exception('Invalid response: expected a JSON list for products');
-    }
-
     // Map each entry to ProductModel, validating shape
-    return rawList.map<ProductModel>((item) {
-      if (item is Map) {
-        // Ensure proper typing for JSON map
-        final map = Map<String, dynamic>.from(item as Map);
-        return ProductModel.fromJson(map);
+    return rawList.map<ProductModel>((dynamic item) {
+      if (item is Map<String, dynamic>) {
+        return ProductModel.fromJson(item);
+      } else if (item is Map) {
+        return ProductModel.fromJson(Map<String, dynamic>.from(item));
       }
 
       throw Exception('Invalid product item type: expected Map<String, dynamic>');
@@ -47,12 +42,6 @@ class ProductRepository {
   /// [ApiService] are allowed to propagate.
   Future<ProductModel> getProductById(int id) async {
     final raw = await apiService.fetchProductById(id);
-
-    if (raw is! Map) {
-      throw Exception('Invalid response: expected a JSON object for product id $id');
-    }
-
-    final map = Map<String, dynamic>.from(raw as Map);
-    return ProductModel.fromJson(map);
+    return ProductModel.fromJson(raw);
   }
 }

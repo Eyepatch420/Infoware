@@ -16,7 +16,7 @@ import 'package:apigetting/data/models/product_model.dart';
 /// product detail screen is performed with named routes and a product id
 /// argument.
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({Key? key}) : super(key: key);
+  const HomeScreen({super.key});
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();

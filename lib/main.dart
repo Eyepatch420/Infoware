@@ -1,8 +1,8 @@
-/// File Responsibility: Application entry point and minimal wiring.
-///
-/// Sets up the provider tree, theme, and named routes. The app entrypoint
-/// remains small and free of business logic or network calls; fetching and
-/// persistence are handled in providers/repositories.
+// File Responsibility: Application entry point and minimal wiring.
+//
+// Sets up the provider tree, theme, and named routes. The app entrypoint
+// remains small and free of business logic or network calls; fetching and
+// persistence are handled in providers/repositories.
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
@@ -32,7 +32,7 @@ class MyApp extends StatelessWidget {
   /// Injected repository to be provided to the product provider.
   final ProductRepository productRepository;
 
-  const MyApp({Key? key, required this.productRepository}) : super(key: key);
+  const MyApp({super.key, required this.productRepository});
 
   @override
   Widget build(BuildContext context) {

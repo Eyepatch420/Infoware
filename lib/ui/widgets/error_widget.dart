@@ -6,7 +6,7 @@ import 'package:flutter/material.dart';
 class AppErrorWidget extends StatelessWidget {
   final String? message;
 
-  const AppErrorWidget({Key? key, this.message}) : super(key: key);
+  const AppErrorWidget({super.key, this.message});
 
   @override
   Widget build(BuildContext context) {

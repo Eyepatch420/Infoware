@@ -1,6 +1,6 @@
-/// File Responsibility: Minimal HTTP client for performing GET requests
-/// against the Fake Store API. This layer only performs network I/O and does
-/// NOT perform JSON-to-model mapping, caching, or any business logic.
+// File Responsibility: Minimal HTTP client for performing GET requests
+// against the Fake Store API. This layer only performs network I/O and does
+// NOT perform JSON-to-model mapping, caching, or any business logic.
 
 import 'dart:convert';
 

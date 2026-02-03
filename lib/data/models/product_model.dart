@@ -1,8 +1,8 @@
-/// File Responsibility: Strongly-typed data models representing products
-/// returned by the Fake Store API.
-///
-/// This file contains plain Dart models with `fromJson` / `toJson` helpers
-/// and minimal, deterministic parsing logic (no network or business rules).
+// File Responsibility: Strongly-typed data models representing products
+// returned by the Fake Store API.
+//
+// This file contains plain Dart models with `fromJson` / `toJson` helpers
+// and minimal, deterministic parsing logic (no network or business rules).
 
 /// Model representing a product from the Fake Store API.
 class ProductModel {

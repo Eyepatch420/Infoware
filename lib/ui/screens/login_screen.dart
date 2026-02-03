@@ -11,7 +11,7 @@ import 'package:apigetting/routes/app_routes.dart';
 /// validation and uses the provider to attempt login. The screen does not
 /// implement authentication logic itself.
 class LoginScreen extends StatefulWidget {
-  const LoginScreen({Key? key}) : super(key: key);
+  const LoginScreen({super.key});
 
   @override
   State<LoginScreen> createState() => _LoginScreenState();
@@ -95,11 +95,11 @@ class _LoginScreenState extends State<LoginScreen> {
                           width: 80,
                           height: 80,
                           decoration: BoxDecoration(
-                            color: Colors.white.withOpacity(0.8),
+                            color: Colors.white.withAlpha((0.8 * 255).round()),
                             shape: BoxShape.circle,
                             boxShadow: [
                               BoxShadow(
-                                color: Colors.black.withOpacity(0.05),
+                                color: Colors.black.withAlpha((0.05 * 255).round()),
                                 blurRadius: 20,
                                 offset: const Offset(0, 10),
                               ),
@@ -130,7 +130,7 @@ class _LoginScreenState extends State<LoginScreen> {
                             hintText: 'Email',
                             hintStyle: TextStyle(color: Colors.grey.shade500),
                             filled: true,
-                            fillColor: Colors.white.withOpacity(0.9),
+                            fillColor: Colors.white.withAlpha((0.9 * 255).round()),
                             prefixIcon: const Icon(
                               Icons.email_outlined,
                               color: Color(0xFF8B7CFF),
@@ -154,7 +154,7 @@ class _LoginScreenState extends State<LoginScreen> {
                             hintText: 'Password',
                             hintStyle: TextStyle(color: Colors.grey.shade500),
                             filled: true,
-                            fillColor: Colors.white.withOpacity(0.9),
+                            fillColor: Colors.white.withAlpha((0.9 * 255).round()),
                             prefixIcon: const Icon(
                               Icons.lock_outline,
                               color: Color(0xFF8B7CFF),
@@ -192,7 +192,7 @@ class _LoginScreenState extends State<LoginScreen> {
                             ),
                             boxShadow: [
                                BoxShadow(
-                                color: const Color(0xFF8B7CFF).withOpacity(0.3),
+                                color: const Color(0xFF8B7CFF).withAlpha((0.3 * 255).round()),
                                 blurRadius: 15,
                                 offset: const Offset(0, 8),
                               ),
